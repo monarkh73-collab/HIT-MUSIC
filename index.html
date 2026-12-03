@@ -3,33 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HIT-MUSIC — Музыкальный портал</title>
+    <title>Продюсерский Центр HIT-MUSIC</title>
 
-    <!-- Мета-теги OpenGraph для красивой карточки в ОК, ВК и Telegram -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="HIT-MUSIC">
-    <meta property="og:title" content="«Продюсерский Центр HIT-MUSIC»">
+    <meta property="og:title" content="Продюсерский Центр HIT-MUSIC">
     <meta property="og:description" content="Заходи по моей ссылке, слушай музыку без границ и забирай 👑 VIP-статус бесплатно!">
-    <meta property="og:image" content="https://monarkh.online/hit-music.png">
+    <meta property="og:image" content="https://github.io/hit-music.png">
     <meta property="og:image:width" content="1586">
     <meta property="og:image:height" content="900">
 
-    <!-- Перенаправление живых пользователей на основной сайт с сохранением ?ref=... -->
     <script>
         (function() {
             var search = window.location.search || '';
-            var targetUrl = 'https://' + 'monarkh.online' + '/' + search;
-            window.location.replace(targetUrl);
+            window.location.replace('https://monarkh.online/' + search);
         })();
     </script>
 </head>
 <body style="background:#0f172a;color:#fff;font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center;">
     <div>
         <p>Переходим на музыкальный портал «Продюсерский Центр HIT-MUSIC»...</p>
-        <p><a id="manual-link" href="https://monarkh.online" style="color:#38bdf8;">Нажмите сюда, если переход не сработал</a></p>
+        <p><a id="manual-link" href="https://monarkh.online/" style="color:#38bdf8;">Нажмите сюда, если переход не сработал</a></p>
     </div>
     <script>
-        document.getElementById('manual-link').href = 'https://' + 'monarkh.online' + '/' + (window.location.search || '');
+        document.getElementById('manual-link').href = 'https://monarkh.online/' + (window.location.search || '');
     </script>
 </body>
 </html>
